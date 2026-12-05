@@ -187,6 +187,9 @@ vim.api.nvim_set_hl(0, 'DiffDelete', { bg = '#484a4a', fg = '#656e76' })
 --------------------------------------------------
 -- KEYMAPS
 --------------------------------------------------
+vim.keymap.set({ 'n', 'x' }, 'q', 'Q', { desc = 'Multicursor' })
+vim.keymap.set({ 'n', 'x' }, 'Q', 'q', { desc = 'Record macro' })
+
 vim.keymap.set('n', 'gd', vim.lsp.buf.definition)
 vim.keymap.set('n', 'gr', vim.lsp.buf.references)
 vim.keymap.set('n', '<leader>s', ':WordSwitch<CR>')
