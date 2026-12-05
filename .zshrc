@@ -1,9 +1,5 @@
 export ZSH="$HOME/.oh-my-zsh"
 ZSH_THEME="robbyrussell"
-# vim mode settings
-KEYTIMEOUT=1
-
-plugins=(git vi-mode)
 
 source $ZSH/oh-my-zsh.sh
 
@@ -13,6 +9,10 @@ alias dcu="docker compose up -d"
 alias dcd="docker compose down"
 
 alias dcn="devcontainer"
+
+alias g="git"
+alias gc="git commit"
+alias gca="git commit --amend --no-edit"
 
 alias lmake="make -f local.Makefile"
 
